@@ -1,0 +1,1 @@
+export{t as birdGeo,n as createBirds}from"./birds-3zR9GidM.js";

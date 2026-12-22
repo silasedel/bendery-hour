@@ -1,1 +1,0 @@
-export{t as createWreck}from"./wreck-YmMHTZ3k.js";

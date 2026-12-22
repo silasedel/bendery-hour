@@ -1,1 +1,0 @@
-export{t as createCockpit}from"./flight_cockpit-BEbIuh12.js";

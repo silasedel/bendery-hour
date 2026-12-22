@@ -1,0 +1,1 @@
+export{t as createDog}from"./dog-CUHGyO4P.js";

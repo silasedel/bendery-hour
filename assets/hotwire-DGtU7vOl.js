@@ -1,0 +1,1 @@
+export{t as createHotwire}from"./hotwire-f-zPL4K4.js";

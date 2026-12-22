@@ -1,0 +1,1 @@
+export{t as createPost}from"./fx_post-COHK1fkb.js";

@@ -1,0 +1,1 @@
+export{t as createCockpit}from"./flight_cockpit-DyXFeztA.js";

@@ -1,0 +1,1 @@
+export{t as createImpact}from"./car_impact-DwEFy1aq.js";

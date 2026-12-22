@@ -1,0 +1,1 @@
+export{t as createLaw}from"./crime-BZTGUYal.js";

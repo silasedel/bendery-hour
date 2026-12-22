@@ -1,0 +1,1 @@
+export{t as createPaper}from"./paper-BrNnq6AB.js";

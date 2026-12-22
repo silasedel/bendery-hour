@@ -1,0 +1,1 @@
+export{t as createViewmodel}from"./viewmodel-C8gmOTA5.js";

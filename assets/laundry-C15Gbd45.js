@@ -1,0 +1,1 @@
+export{t as createLaundry}from"./laundry-CDxhF-dG.js";

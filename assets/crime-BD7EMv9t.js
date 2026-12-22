@@ -1,1 +1,0 @@
-export{t as createLaw}from"./crime-6lgbrPrI.js";

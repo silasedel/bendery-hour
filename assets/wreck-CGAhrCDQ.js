@@ -1,0 +1,1 @@
+export{t as createWreck}from"./wreck-DY-RP0Q_.js";
