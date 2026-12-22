@@ -1,0 +1,617 @@
+{
+ "radio1": {
+  "who": "Radio",
+  "text": "Bendery. Second of March. All flights are grounded until further notice. Stay in your homes.",
+  "dur": 6.22
+ },
+ "p1": {
+  "who": "Yuri",
+  "text": "Taras! Leave the bags! Come inside, quickly!",
+  "dur": 3.44
+ },
+ "p2": {
+  "who": "Taras",
+  "text": "Grandpa, what is that sound?",
+  "dur": 2.31
+ },
+ "p3": {
+  "who": "Yuri",
+  "text": "That is not thunder, boy. Down! Get down!",
+  "dur": 3.48
+ },
+ "c1": {
+  "who": "Yuri",
+  "text": "Well. The house finally got its new window.",
+  "dur": 3.71
+ },
+ "c2": {
+  "who": "Taras",
+  "text": "Don't joke. Your leg is crushed. You need a hospital, tonight.",
+  "dur": 4.75
+ },
+ "c3": {
+  "who": "Yuri",
+  "text": "Roads are closed. Flights are grounded. So... we ground nothing. We take the Antonov.",
+  "dur": 7.66
+ },
+ "c4": {
+  "who": "Taras",
+  "text": "The An-2? At the airstrip? Grandpa, that is stealing.",
+  "dur": 4.3
+ },
+ "c5": {
+  "who": "Yuri",
+  "text": "I flew her nineteen years. It is not stealing. It is retirement pay.",
+  "dur": 5.68
+ },
+ "c6": {
+  "who": "Yuri",
+  "text": "Go alone first. Learn the town. Make me a road. Then come back with the sled.",
+  "dur": 6.27
+ },
+ "c7": {
+  "who": "Yuri",
+  "text": "The key? I hid it when they retired me. The man in the square always shows the way.",
+  "dur": 6.4
+ },
+ "c8": {
+  "who": "Yuri",
+  "text": "One gate to the airstrip, and it is guarded. You can fool it, blind it, burn it, or walk around it on the ice. You choose.",
+  "dur": 9.22
+ },
+ "c9": {
+  "who": "Yuri",
+  "text": "And watch your feet. Snow remembers everything. Only new snow forgets.",
+  "dur": 5.71
+ },
+ "c10": {
+  "who": "Yuri",
+  "text": "Take my rifle. Five shots, and every one will wake the town. And the bottles. The empty ones, Taras.",
+  "dur": 8.42
+ },
+ "h1": {
+  "who": "Yuri",
+  "text": "The siren in the Palace? Zina always forgot the lock. So she used the number on the old tank.",
+  "dur": 7.42
+ },
+ "s1": {
+  "who": "Yuri",
+  "text": "My chariot. Pull steady. Every bump, I will feel it.",
+  "dur": 5.23
+ },
+ "s2": {
+  "who": "Yuri",
+  "text": "Behind us. Lights.",
+  "dur": 2.07
+ },
+ "s3": {
+  "who": "Yuri",
+  "text": "On the left. Stop, stop.",
+  "dur": 2.38
+ },
+ "s4": {
+  "who": "Yuri",
+  "text": "On the right. Careful.",
+  "dur": 2.0
+ },
+ "s5": {
+  "who": "Yuri",
+  "text": "They found our tracks. Move, boy.",
+  "dur": 2.47
+ },
+ "s6": {
+  "who": "Yuri",
+  "text": "Aah! My leg! Slowly!",
+  "dur": 2.97
+ },
+ "s7": {
+  "who": "Yuri",
+  "text": "So cold. Talk to me, Taras.",
+  "dur": 3.7
+ },
+ "s8": {
+  "who": "Taras",
+  "text": "We are close. Stay with me.",
+  "dur": 2.36
+ },
+ "s9": {
+  "who": "Yuri",
+  "text": "There she is. Look at her. Still beautiful.",
+  "dur": 4.52
+ },
+ "s10": {
+  "who": "Yuri",
+  "text": "Ice talks. When she groans, do not stand still.",
+  "dur": 4.77
+ },
+ "s11": {
+  "who": "Yuri",
+  "text": "I have one flare left. Watch this.",
+  "dur": 3.33
+ },
+ "s12": {
+  "who": "Yuri",
+  "text": "Good. Snow. Now they are blind.",
+  "dur": 3.86
+ },
+ "k1": {
+  "who": "Yuri",
+  "text": "Help me up. You sit left. I talk, you fly.",
+  "dur": 4.68
+ },
+ "k2": {
+  "who": "Yuri",
+  "text": "White lever, all the way. Fuel.",
+  "dur": 2.91
+ },
+ "k3": {
+  "who": "Yuri",
+  "text": "Black lever, halfway. Mixture.",
+  "dur": 2.89
+ },
+ "k4": {
+  "who": "Yuri",
+  "text": "Now the starter. Hold it. Listen to her sing. Let go when she sings highest.",
+  "dur": 6.12
+ },
+ "k5": {
+  "who": "Yuri",
+  "text": "Too early! Again!",
+  "dur": 1.66
+ },
+ "k6": {
+  "who": "Yuri",
+  "text": "She is frozen. Prime her more.",
+  "dur": 2.58
+ },
+ "k7": {
+  "who": "Yuri",
+  "text": "Ha! There is her voice! Red lever, forward, everything!",
+  "dur": 4.62
+ },
+ "k8": {
+  "who": "Yuri",
+  "text": "No key? Then the red wire and the yellow one. Under the panel. Do not tell anyone I taught you.",
+  "dur": 7.16
+ },
+ "f1": {
+  "who": "Yuri",
+  "text": "Keep her straight. Wait. Wait for speed.",
+  "dur": 3.29
+ },
+ "f2": {
+  "who": "Yuri",
+  "text": "Now! Pull! Gently!",
+  "dur": 2.31
+ },
+ "f3": {
+  "who": "Taras",
+  "text": "We are flying. Grandpa, we are flying!",
+  "dur": 3.67
+ },
+ "f4": {
+  "who": "Yuri",
+  "text": "Stay low, over the river. Follow the sun.",
+  "dur": 3.74
+ },
+ "f5": {
+  "who": "Yuri",
+  "text": "Tracers! Left! Go left!",
+  "dur": 2.53
+ },
+ "f6": {
+  "who": "Yuri",
+  "text": "Helicopter! Get into the smoke, he cannot see us there!",
+  "dur": 3.74
+ },
+ "f7": {
+  "who": "Yuri",
+  "text": "Engine is choking. Nose down, give her speed. She will come back.",
+  "dur": 4.32
+ },
+ "f8": {
+  "who": "Yuri",
+  "text": "Look back once. Only once. That is home.",
+  "dur": 4.69
+ },
+ "f9": {
+  "who": "Yuri",
+  "text": "You have good hands. Better than mine.",
+  "dur": 3.27
+ },
+ "f10": {
+  "who": "Taras",
+  "text": "Hold on. I can see the hospital field.",
+  "dur": 2.73
+ },
+ "f11": {
+  "who": "Yuri",
+  "text": "Now land her like you are putting down a sleeping child.",
+  "dur": 4.06
+ },
+ "e1": {
+  "who": "Yuri",
+  "text": "Not bad. Next time, use the wheels first.",
+  "dur": 4.5
+ },
+ "l1": {
+  "who": "Lyosha",
+  "text": "Don't shoot! Please. I am not... I don't even know why they sent me here.",
+  "dur": 5.5
+ },
+ "l2": {
+  "who": "Taras",
+  "text": "How old are you?",
+  "dur": 1.46
+ },
+ "l3": {
+  "who": "Lyosha",
+  "text": "Eighteen. My mother thinks I am in Odessa.",
+  "dur": 3.39
+ },
+ "l4": {
+  "who": "Lyosha",
+  "text": "I will leave the gate open for you. But my friends sleep near the fuel yard. Please. Nothing must happen there.",
+  "dur": 6.91
+ },
+ "l5": {
+  "who": "Lyosha",
+  "text": "Go. Quickly. I never saw you.",
+  "dur": 2.34
+ },
+ "l6": {
+  "who": "Lyosha",
+  "text": "You burned them. You promised me.",
+  "dur": 2.8
+ },
+ "b_what1": {
+  "who": "Soldier",
+  "text": "What was that?",
+  "dur": 0.97
+ },
+ "b_what2": {
+  "who": "Soldier",
+  "text": "Did you hear something?",
+  "dur": 1.19
+ },
+ "b_tracks1": {
+  "who": "Soldier",
+  "text": "Footprints. Fresh ones.",
+  "dur": 2.21
+ },
+ "b_tracks2": {
+  "who": "Soldier",
+  "text": "Someone came through here.",
+  "dur": 2.31
+ },
+ "b_spot1": {
+  "who": "Soldier",
+  "text": "There! Stop!",
+  "dur": 1.52
+ },
+ "b_spot2": {
+  "who": "Soldier",
+  "text": "Contact! Over there!",
+  "dur": 1.73
+ },
+ "b_lost1": {
+  "who": "Soldier",
+  "text": "Where did he go?",
+  "dur": 1.44
+ },
+ "b_lost2": {
+  "who": "Soldier",
+  "text": "He was right here. Spread out.",
+  "dur": 2.18
+ },
+ "b_clear1": {
+  "who": "Soldier",
+  "text": "Nothing. Back to post.",
+  "dur": 2.28
+ },
+ "b_clear2": {
+  "who": "Soldier",
+  "text": "Just the wind.",
+  "dur": 1.43
+ },
+ "b_down": {
+  "who": "Soldier",
+  "text": "Man down!",
+  "dur": 1.1
+ },
+ "b_dark": {
+  "who": "Soldier",
+  "text": "Who cut the lights?",
+  "dur": 1.43
+ },
+ "b_siren": {
+  "who": "Soldier",
+  "text": "Air raid! Shelter! Move!",
+  "dur": 2.29
+ },
+ "b_fire": {
+  "who": "Soldier",
+  "text": "The fuel yard is burning! Go, go!",
+  "dur": 2.82
+ },
+ "b_idle1": {
+  "who": "Soldier",
+  "text": "My feet are frozen.",
+  "dur": 1.95
+ },
+ "b_idle2": {
+  "who": "Soldier",
+  "text": "They said one week. One week.",
+  "dur": 3.06
+ },
+ "b_idle3": {
+  "who": "Soldier",
+  "text": "You got a cigarette?",
+  "dur": 1.07
+ },
+ "b_cover": {
+  "who": "Soldier",
+  "text": "Covering!",
+  "dur": 0.9
+ },
+ "b_flank": {
+  "who": "Soldier",
+  "text": "Go around him!",
+  "dur": 1.3
+ },
+ "b_reload": {
+  "who": "Soldier",
+  "text": "Reloading!",
+  "dur": 0.98
+ },
+ "b_gun1": {
+  "who": "Soldier",
+  "text": "Put that down! Now!",
+  "dur": 1.82
+ },
+ "b_gun2": {
+  "who": "Soldier",
+  "text": "The rifle. Away. I will not say it twice.",
+  "dur": 3.47
+ },
+ "b_gunok": {
+  "who": "Soldier",
+  "text": "Good. Keep it out of sight and go home.",
+  "dur": 3.0
+ },
+ "b_stop1": {
+  "who": "Soldier",
+  "text": "Stop! Stay where you are!",
+  "dur": 2.16
+ },
+ "b_stop2": {
+  "who": "Soldier",
+  "text": "You! Don't move!",
+  "dur": 1.65
+ },
+ "b_grab": {
+  "who": "Soldier",
+  "text": "Got you. You come with me.",
+  "dur": 2.18
+ },
+ "b_zone1": {
+  "who": "Soldier",
+  "text": "You can't be here. Turn around.",
+  "dur": 2.38
+ },
+ "b_zone2": {
+  "who": "Soldier",
+  "text": "This is a closed area. Go back.",
+  "dur": 2.58
+ },
+ "b_hands": {
+  "who": "Soldier",
+  "text": "Hey! Hands off that!",
+  "dur": 1.65
+ },
+ "b_gate1": {
+  "who": "Soldier",
+  "text": "Closed. Nobody leaves town.",
+  "dur": 2.45
+ },
+ "b_gate2": {
+  "who": "Soldier",
+  "text": "I said closed. Go home.",
+  "dur": 2.57
+ },
+ "b_sled1": {
+  "who": "Soldier",
+  "text": "What happened to the old man?",
+  "dur": 1.8
+ },
+ "b_sled2": {
+  "who": "Soldier",
+  "text": "Keep him warm. The doctor left on Tuesday.",
+  "dur": 3.38
+ },
+ "b_home1": {
+  "who": "Soldier",
+  "text": "Cold night. Go home.",
+  "dur": 2.05
+ },
+ "b_home2": {
+  "who": "Soldier",
+  "text": "Move along, lad.",
+  "dur": 1.43
+ },
+ "b_run": {
+  "who": "Soldier",
+  "text": "Why are you running?",
+  "dur": 1.27
+ },
+ "b_behind": {
+  "who": "Soldier",
+  "text": "What are you doing behind me?",
+  "dur": 1.71
+ },
+ "b_shots2": {
+  "who": "Soldier",
+  "text": "Get inside! Somebody is shooting!",
+  "dur": 2.49
+ },
+ "b_watch": {
+  "who": "Soldier",
+  "text": "Hey! Watch it!",
+  "dur": 1.56
+ },
+ "b_steal": {
+  "who": "Soldier",
+  "text": "Hey! That is not yours!",
+  "dur": 2.78
+ },
+ "b_him": {
+  "who": "Soldier",
+  "text": "Wait. It's him! Stop!",
+  "dur": 2.49
+ },
+ "b_told": {
+  "who": "Soldier",
+  "text": "What? Show me where.",
+  "dur": 1.65
+ },
+ "t_sled": {
+  "who": "Taras",
+  "text": "A shell hit the house.",
+  "dur": 1.81
+ },
+ "c11": {
+  "who": "Yuri",
+  "text": "And hide the rifle. They do not care about us, as long as we look harmless.",
+  "dur": 6.11
+ },
+ "w_hi1": {
+  "who": "Woman",
+  "text": "Good evening.",
+  "dur": 1.16
+ },
+ "w_hi2": {
+  "who": "Woman",
+  "text": "Cold, isn't it?",
+  "dur": 1.96
+ },
+ "w_hi3": {
+  "who": "Old woman",
+  "text": "Go home, child. It is late.",
+  "dur": 2.92
+ },
+ "w_hi4": {
+  "who": "Man",
+  "text": "They closed the road again.",
+  "dur": 1.85
+ },
+ "w_hi5": {
+  "who": "Man",
+  "text": "No bread until morning.",
+  "dur": 1.92
+ },
+ "w_hi6": {
+  "who": "Boy",
+  "text": "Is that a real airplane, behind the gate?",
+  "dur": 2.63
+ },
+ "w_bus": {
+  "who": "Man",
+  "text": "There is no bus. There has been no bus since Monday.",
+  "dur": 3.68
+ },
+ "w_shop1": {
+  "who": "Woman",
+  "text": "We have been standing here since four.",
+  "dur": 2.75
+ },
+ "w_talk1": {
+  "who": "Woman",
+  "text": "They say the bridge is shut.",
+  "dur": 2.03
+ },
+ "w_talk2": {
+  "who": "Man",
+  "text": "They say a lot of things.",
+  "dur": 1.96
+ },
+ "w_talk3": {
+  "who": "Old woman",
+  "text": "I lived through one war. One was enough.",
+  "dur": 3.59
+ },
+ "w_talk4": {
+  "who": "Woman",
+  "text": "My sister got out on Sunday. The last car.",
+  "dur": 3.69
+ },
+ "w_sled1": {
+  "who": "Woman",
+  "text": "Yuri? My God, what happened to him?",
+  "dur": 3.23
+ },
+ "w_sled2": {
+  "who": "Man",
+  "text": "Is he alive? Go, go, get him warm.",
+  "dur": 2.77
+ },
+ "w_gun1": {
+  "who": "Woman",
+  "text": "He has a gun!",
+  "dur": 1.37
+ },
+ "w_gun2": {
+  "who": "Man",
+  "text": "Put that away, are you mad?",
+  "dur": 2.32
+ },
+ "w_shot1": {
+  "who": "Woman",
+  "text": "Inside! Everybody inside!",
+  "dur": 2.55
+ },
+ "w_shot2": {
+  "who": "Man",
+  "text": "Get down!",
+  "dur": 1.12
+ },
+ "w_jet": {
+  "who": "Old woman",
+  "text": "Lord, not again.",
+  "dur": 2.49
+ },
+ "w_tell": {
+  "who": "Civilian",
+  "text": "Soldier! Over there! I saw him do it!",
+  "dur": 3.23
+ },
+ "w_hurt": {
+  "who": "Man",
+  "text": "What are you doing? Help!",
+  "dur": 2.23
+ },
+ "w_siren": {
+  "who": "Woman",
+  "text": "The siren! Down to the shelter!",
+  "dur": 2.37
+ },
+ "b_back": {
+  "who": "Soldier",
+  "text": "Stop! Come back!",
+  "dur": 1.91
+ },
+ "b_last": {
+  "who": "Soldier",
+  "text": "Last warning! Stop, or I shoot!",
+  "dur": 2.75
+ },
+ "b_creep": {
+  "who": "Soldier",
+  "text": "Hey, you! What are you creeping around for? Come here.",
+  "dur": 3.65
+ },
+ "b_out": {
+  "who": "Soldier",
+  "text": "Out. And stay out.",
+  "dur": 2.18
+ }
+}

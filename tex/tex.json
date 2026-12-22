@@ -1,0 +1,103 @@
+{
+"snow": {
+"size": 3
+},
+"mud": {
+"size": 3
+},
+"ice": {
+"size": 5
+},
+"stucco_yellow": {
+"size": 3
+},
+"stucco_cream": {
+"size": 3
+},
+"stucco_blue": {
+"size": 3
+},
+"stucco_grey": {
+"size": 3
+},
+"brick_red": {
+"size": 1.35
+},
+"concrete": {
+"size": 3
+},
+"asphalt": {
+"size": 4
+},
+"corrugated_rust": {
+"size": 1.6
+},
+"wood_planks": {
+"size": 1.7
+},
+"wood_dark": {
+"size": 1.7
+},
+"wood_paint_green": {
+"size": 1.5
+},
+"wood_paint_blue": {
+"size": 1.5
+},
+"roof_slate": {
+"size": 2.4
+},
+"granite_red": {
+"size": 1.2
+},
+"metal_rust": {
+"size": 1.5
+},
+"metal_green": {
+"size": 1.5
+},
+"stone_steps": {
+"size": 2.4
+},
+"plaster_damaged": {
+"size": 3
+},
+"bark": {
+"size": 0.9
+},
+"lace": {
+"size": 1,
+"img": true
+},
+"birch": {
+"size": 0.8
+},
+"fabric_plaid": {
+"size": 0.7
+},
+"fabric_stripe": {
+"size": 0.7
+},
+"gravel": {
+"size": 2
+},
+"cockpit_blue": {
+"size": 1.2
+},
+"dial_atlas": {
+"size": 1,
+"img": true
+},
+"window_lit": {
+"size": 1,
+"img": true
+},
+"sign_produkty": {
+"size": 1,
+"img": true
+},
+"paper": {
+"size": 1,
+"img": true
+}
+}

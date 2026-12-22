@@ -1,0 +1,1 @@
+export{t as createRooms}from"./doors_rooms-BfyD1Wj7.js";

@@ -1,0 +1,411 @@
+{
+ "an2": {
+  "file": "an2.glb",
+  "min": [
+   -9.1,
+   -0.0,
+   -6.2
+  ],
+  "max": [
+   9.1,
+   5.02,
+   6.32
+  ],
+  "size": [
+   18.2,
+   5.02,
+   12.52
+  ],
+  "tris": 70748,
+  "nodes": {
+   "body": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "prop": [
+    -0.02,
+    2.72,
+    5.9
+   ],
+   "snow": [
+    0.0,
+    0.0,
+    -0.0
+   ]
+  },
+  "mainWheels": {
+   "x": 1.64,
+   "z": 3.81,
+   "bottomY": 0.0
+  },
+  "tailWheel": {
+   "z": -4.39,
+   "bottomY": 0.1
+  },
+  "notes": "Nose +Z. Spin node 'prop' about local Z. Toggle/hide node 'snow' for flight. Stands level (flying attitude); fin top 5.0 m, upper wing about 4.4 m. Cockpit eye point about [0.4,3.55,3.9]."
+ },
+ "lada": {
+  "file": "lada.glb",
+  "min": [
+   -0.92,
+   0.0,
+   -2.05
+  ],
+  "max": [
+   0.92,
+   1.55,
+   2.05
+  ],
+  "size": [
+   1.84,
+   1.55,
+   4.1
+  ],
+  "tris": 108408,
+  "nodes": {
+   "lada": [
+    0,
+    0,
+    0
+   ],
+   "door_fl": [
+    0.772,
+    0.0,
+    0.611
+   ],
+   "cabin": [
+    0,
+    0,
+    0
+   ],
+   "steer": [
+    0.36,
+    0.8,
+    0.225
+   ],
+   "n_speed": [
+    0.29,
+    0.782,
+    0.459
+   ],
+   "n_fuel": [
+    0.43,
+    0.782,
+    0.459
+   ],
+   "wheel_fl": [
+    0.69,
+    0.295,
+    1.2
+   ],
+   "wheel_fr": [
+    -0.69,
+    0.295,
+    1.2
+   ],
+   "wheel_rl": [
+    0.68,
+    0.295,
+    -1.224
+   ],
+   "wheel_rr": [
+    -0.68,
+    0.295,
+    -1.224
+   ]
+  },
+  "notes": "Nose +Z. Built by tools/blender/pol_lada.py. door_fl hinge (open = rotation.y negative), steer turns about local z, needles n_speed / n_fuel rotation.z -2.1..2.1, cabin = interior."
+ },
+ "truck": {
+  "file": "truck.glb",
+  "min": [
+   -1.31,
+   0.0,
+   -3.25
+  ],
+  "max": [
+   1.31,
+   3.28,
+   3.25
+  ],
+  "size": [
+   2.62,
+   3.28,
+   6.5
+  ],
+  "tris": 101940,
+  "nodes": {
+   "truck": [
+    0,
+    0,
+    0
+   ],
+   "door_fl": [
+    0.899,
+    0.0,
+    1.612
+   ],
+   "wheel_fl": [
+    0.985,
+    0.545,
+    2.25
+   ],
+   "wheel_fr": [
+    -0.985,
+    0.545,
+    2.25
+   ],
+   "wheel_ml": [
+    0.985,
+    0.545,
+    -1.03
+   ],
+   "wheel_mr": [
+    -0.985,
+    0.545,
+    -1.03
+   ],
+   "wheel_rl": [
+    0.985,
+    0.545,
+    -2.16
+   ],
+   "wheel_rr": [
+    -0.985,
+    0.545,
+    -2.16
+   ],
+   "cabin": [
+    0,
+    0,
+    0
+   ],
+   "steer": [
+    0.48,
+    1.965,
+    1.415
+   ],
+   "n_speed": [
+    0.39,
+    1.867,
+    1.496
+   ],
+   "n_fuel": [
+    0.57,
+    1.867,
+    1.496
+   ]
+  },
+  "notes": "Nose +Z. Built by tools/blender/pol_truck.py. Same nodes as the lada, six wheel_* nodes."
+ },
+ "btr": {
+  "file": "btr.glb",
+  "min": [
+   -1.67,
+   0.0,
+   -3.8
+  ],
+  "max": [
+   1.67,
+   2.75,
+   3.8
+  ],
+  "size": [
+   3.34,
+   2.75,
+   7.6
+  ],
+  "tris": 83512,
+  "nodes": {
+   "btr": [
+    0,
+    0,
+    0
+   ],
+   "turret": [
+    0.0,
+    2.2,
+    0.66
+   ],
+   "wheel_1l": [
+    1.335,
+    0.64,
+    2.09
+   ],
+   "wheel_1r": [
+    -1.335,
+    0.64,
+    2.09
+   ],
+   "wheel_2l": [
+    1.335,
+    0.64,
+    0.68
+   ],
+   "wheel_2r": [
+    -1.335,
+    0.64,
+    0.68
+   ],
+   "wheel_3l": [
+    1.335,
+    0.64,
+    -1.02
+   ],
+   "wheel_3r": [
+    -1.335,
+    0.64,
+    -1.02
+   ],
+   "wheel_4l": [
+    1.335,
+    0.64,
+    -2.42
+   ],
+   "wheel_4r": [
+    -1.335,
+    0.64,
+    -2.42
+   ]
+  },
+  "muzzle": [
+   -0.03,
+   2.43,
+   2.94
+  ],
+  "notes": "Built by tools/blender/pol_armor.py btr. turret and wheel_* nodes turn."
+ },
+ "t34": {
+  "file": "t34.glb",
+  "min": [
+   -1.72,
+   0.0,
+   -3.3
+  ],
+  "max": [
+   1.72,
+   3.36,
+   4.8
+  ],
+  "size": [
+   3.44,
+   3.36,
+   8.1
+  ],
+  "tris": 25999,
+  "nodes": {
+   "t34": [
+    0.0,
+    0.0,
+    -0.0
+   ]
+  },
+  "muzzle": [
+   -0.07,
+   2.48,
+   4.8
+  ],
+  "notes": "Nose/gun +Z. Origin at hull centre, so the gun overhangs +Z."
+ },
+ "lenin": {
+  "file": "lenin.glb",
+  "min": [
+   -1.25,
+   0.0,
+   -0.92
+  ],
+  "max": [
+   1.25,
+   4.2,
+   0.92
+  ],
+  "size": [
+   2.5,
+   4.2,
+   1.84
+  ],
+  "tris": 21999,
+  "nodes": {
+   "lenin": [
+    0.0,
+    0.0,
+    -0.0
+   ]
+  },
+  "armDirectionXZ": [
+   -0.83,
+   0.56
+  ],
+  "handTip": [
+   -1.25,
+   3.72,
+   0.85
+  ],
+  "notes": "Faces +Z. Right arm points to -X and partly forward (+Z). Thin round bronze base included."
+ },
+ "mi24": {
+  "file": "mi24.glb",
+  "min": [
+   -8.24,
+   0.0,
+   -9.85
+  ],
+  "max": [
+   8.24,
+   7.16,
+   8.65
+  ],
+  "size": [
+   16.48,
+   7.16,
+   18.5
+  ],
+  "tris": 31135,
+  "nodes": {
+   "body": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "rotor": [
+    0.0,
+    5.72,
+    1.25
+   ],
+   "tailrotor": [
+    0.86,
+    5.42,
+    -7.9
+   ]
+  },
+  "notes": "Nose +Z. 'rotor' spins about local Y, 'tailrotor' about local X. Wheels at y=0. Fuselage 17.3 m, size includes rotors."
+ },
+ "tractor": {
+  "file": "tractor.glb",
+  "min": [
+   -1.17,
+   0.0,
+   -1.9
+  ],
+  "max": [
+   1.17,
+   3.05,
+   1.9
+  ],
+  "size": [
+   2.34,
+   3.05,
+   3.8
+  ],
+  "tris": 49724,
+  "nodes": {
+   "tractor": [
+    0,
+    0,
+    0
+   ]
+  },
+  "notes": "Built by tools/blender/pol_armor.py tractor."
+ }
+}

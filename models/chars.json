@@ -1,0 +1,180 @@
+{
+ "yuri.glb": {
+  "bytes": 5726612,
+  "bbox_min": [
+   -0.522,
+   0,
+   -0.19
+  ],
+  "bbox_max": [
+   0.544,
+   1.74,
+   0.203
+  ],
+  "size": [
+   1.066,
+   1.74,
+   0.393
+  ],
+  "tris": 30000,
+  "bones": [
+   "Hips",
+   "LeftUpLeg",
+   "LeftLeg",
+   "LeftFoot",
+   "LeftToeBase",
+   "RightUpLeg",
+   "RightLeg",
+   "RightFoot",
+   "RightToeBase",
+   "Spine02",
+   "Spine01",
+   "Spine",
+   "LeftShoulder",
+   "LeftArm",
+   "LeftForeArm",
+   "LeftHand",
+   "neck",
+   "Head",
+   "head_end",
+   "headfront",
+   "RightShoulder",
+   "RightArm",
+   "RightForeArm",
+   "RightHand"
+  ],
+  "clips": {
+   "idle": 7.833,
+   "limp": 4.033,
+   "idle_alt": 1.867
+  },
+  "notes": "Faces +Z, origin between feet. Skinned mesh node char1. Bones in metres (no 0.01 scale). Bandaged leg = LeftLeg. idle = calm breathing/look-around loop, limp = in-place limping walk loop, idle_alt = short idle with one arm half raised."
+ },
+ "soldier.glb": {
+  "bytes": 1518560,
+  "bbox_min": [
+   -0.469,
+   0,
+   -0.189
+  ],
+  "bbox_max": [
+   0.477,
+   1.8,
+   0.188
+  ],
+  "size": [
+   0.946,
+   1.8,
+   0.376
+  ],
+  "tris": 18000,
+  "bones": [
+   "Hips",
+   "LeftUpLeg",
+   "LeftLeg",
+   "LeftFoot",
+   "LeftToeBase",
+   "RightUpLeg",
+   "RightLeg",
+   "RightFoot",
+   "RightToeBase",
+   "Spine02",
+   "Spine01",
+   "Spine",
+   "LeftShoulder",
+   "LeftArm",
+   "LeftForeArm",
+   "LeftHand",
+   "neck",
+   "Head",
+   "head_end",
+   "headfront",
+   "RightShoulder",
+   "RightArm",
+   "RightForeArm",
+   "RightHand",
+   "weapon"
+  ],
+  "clips": {
+   "idle": 7.833,
+   "walk": 4.133,
+   "run": 0.5,
+   "aim": 3,
+   "shoot": 0.7,
+   "crouch": 4.3,
+   "search": 5.167,
+   "hit": 1.1,
+   "die": 3.233,
+   "throw": 1.033,
+   "walk_aim": 3.267,
+   "look": 4
+  },
+  "notes": "Faces +Z, origin between feet. Has an extra animated bone named weapon: add rifle.glb scene as its child with identity transform (position 0, rotation 0, scale 1) and the rifle sits in both hands in idle, walk, run, aim, shoot, crouch, search, walk_aim and look. In hit, die and throw it is fixed to the right hand; in die detach/drop the rifle at about 0.6 s. Barrel points +Z (character forward) in aim, shoot, walk_aim. Loops: idle walk run aim crouch search walk_aim look. LoopOnce + clampWhenFinished: shoot hit die throw. walk/run/walk_aim are in place. die moves the hips backward (falls on the back, away from facing). shoot kick peaks at 0.04 s and starts/ends on the aim pose."
+ },
+ "rifle.glb": {
+  "bytes": 756168,
+  "bbox_min": [
+   -0.05,
+   -0.113,
+   -0.694
+  ],
+  "bbox_max": [
+   0.05,
+   0.092,
+   0.326
+  ],
+  "size": [
+   0.101,
+   0.205,
+   1.02
+  ],
+  "tris": 15426,
+  "bones": [],
+  "clips": {},
+  "notes": "1.02 m, barrel -Z, up +Y, origin at grip behind trigger. Muzzle at about z=-0.69."
+ },
+ "arm_l.glb": {
+  "bytes": 490176,
+  "bbox_min": [
+   -0.066,
+   -0.078,
+   -0.047
+  ],
+  "bbox_max": [
+   0.098,
+   0.078,
+   0.452
+  ],
+  "size": [
+   0.164,
+   0.157,
+   0.5
+  ],
+  "tris": 9954,
+  "bones": [],
+  "clips": {},
+  "notes": "Fist toward -Z, elbow end +Z, up +Y (thumb side), origin at centre of the fist grip. Mirror of arm_r. Sleeve is open at the elbow."
+ },
+ "arm_r.glb": {
+  "bytes": 490176,
+  "bbox_min": [
+   -0.098,
+   -0.078,
+   -0.047
+  ],
+  "bbox_max": [
+   0.066,
+   0.078,
+   0.452
+  ],
+  "size": [
+   0.164,
+   0.157,
+   0.5
+  ],
+  "tris": 9954,
+  "bones": [],
+  "clips": {},
+  "notes": "Fist toward -Z, elbow end +Z, up +Y (thumb side), palm/fingertips face -X, origin at centre of the fist grip. Sleeve is open at the elbow."
+ }
+}

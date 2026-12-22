@@ -1,0 +1,1 @@
+{"width": 1600, "height": 1400, "scale": 4.517241379310345, "offsetX": 720.948275862069, "offsetY": 767.7586206896552, "bounds": {"x0": -145, "x1": 180, "z0": -160, "z1": 130}, "note": "px = x*scale+offsetX ; py = z*scale+offsetY ; north is up"}

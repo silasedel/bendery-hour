@@ -1,0 +1,1 @@
+export{t as vehicleDetail}from"./vehicle_detail-DIIxzDkc.js";

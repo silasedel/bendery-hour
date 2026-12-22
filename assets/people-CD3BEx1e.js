@@ -1,0 +1,1 @@
+export{t as dressSoldier}from"./people-BjPEVfQw.js";

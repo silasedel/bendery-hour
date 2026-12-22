@@ -1,0 +1,1 @@
+export{t as buildHospital,n as treePictures}from"./flight_hospital-ClgdKU3m.js";
